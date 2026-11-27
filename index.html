@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Азалия Алишева — продуктовый аналитик</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Cormorant+Garamond:wght@500;700&family=Marck+Script&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Yeseva+One&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2e3d0; --paper:#c7d7e7; --ink:#2a1c17; --darkbg: #2a1c17; --headerink: #86b7ca; --cerulean:#86b7ca; --wine:#6e1d27; --cranberry:#8a2b3b; --plum:#761353; --blood:rgb(176, 32, 49); --pink:#e9a3a8; --darkpink:#e1b0a7; --line:#2a1c1733; --skill-folder-span:#f7e8d7; --strip-text:#f4ecdd; --bar-background:#e2d4c2; --flower:#c85765; --flower-op:.26;;
+  --display:'Unbounded','Arial Black',Impact,sans-serif;--old:'Cormorant Garamond',Georgia,serif;
+  --script:'Marck Script','Segoe Script',cursive;
+  --serif:'Alegreya',Georgia,serif;--title:'Yeseva One',Georgia,serif;
+  --mono:'IBM Plex Mono','Courier New',monospace;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1412; --paper:#2b1e1a; --ink:#efe3cf; --darkbg:var(--paper); --headerink: var(--ink); --mist:#9fb4b8; --mist2:#7f979c; --pink:#d68a8e; --line:#efe3cf33; --repeating-stripe1:#3b2424; --repeating-stripe2:#251816; --flower:#e9a3a8; --flower-op:.13; }}
+:root[data-theme="dark"]{--bg:#1d1412; --paper:#2b1e1a; --ink:#efe3cf; --darkbg: var(--paper); --headerink: var(--ink); --mist:#9fb4b8; --mist2:#7f979c; --pink:#d68a8e; --line:#efe3cf33; --flower:#e9a3a8; --flower-op:.13;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;overflow:auto;scrollbar-width:none;-ms-overflow-style:none}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 1.25rem/1.6 var(--serif);overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+.star{color:var(--blood);font-family:var(--serif)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .star{color:var(--pink)}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) .star{color:var(--pink)}}
+
+
+
+/* hero */
+.hero{position:relative;padding:18px 0 0;min-height:92vh;display:flex;flex-direction:column;overflow:hidden}
+.hero h1{color:var(--headerink); font:800 clamp(2.3rem,13.5vw,3.6rem)/.98 var(--display);text-transform:uppercase;margin:0;letter-spacing:-.02em}
+@media(min-width:721px){.hero h1{font-size:min(8.2vw,5.6rem)}}
+.hero h1 span{display:block}
+.script{font-family:var(--script);color:var(--blood);font-size:clamp(2.2rem,8vw,5.2rem);line-height:1;display:block;transform:rotate(-5deg);margin:-.35em 0 0 .4em;position:relative;z-index:2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .script{color:var(--pink);}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) .script{color:var(--pink);}}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:end;width:100%;flex:1}
+.hero-grid>div:first-child{align-self:center;padding-bottom:36px}
+.portrait{position:relative;justify-self:center;width:100%;max-width:470px;margin-top:30px}
+.portrait::before{content:"";position:absolute;left:50%;top:30%;width:150%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;}
+.portrait .photo{position:relative;z-index:1;display:block;width:122%;max-width:none;height:auto;margin:0 -11%;}
+.sub{font:400 .95rem/1.5 var(--mono);max-width:34ch;margin-top:28px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.tag{font:500 .85rem var(--mono);padding:6px 12px;background:var(--blood);color:var(--bg);transform:rotate(-2deg);clip-path:polygon(0 8%,4% 0,18% 6%,35% 0,52% 7%,70% 0,86% 6%,100% 0,98% 92%,82% 100%,62% 94%,40% 100%,20% 93%,3% 100%)}
+.tag:nth-child(even){transform:rotate(1.5deg);background:var(--darkbg);color:var(--bg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tag{background:var(--pink);} :root:not([data-theme="light"]) .tag:nth-child(even){background:var(--ink);}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) .tag{background:var(--pink);} :root:not([data-theme="light"]) .tag:nth-child(even){background:var(--ink);}}
+.portrait::before{background-color:var(--cerulean);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .portrait::before{background-color:var(--pink);}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) .portrait::before{background-color:var(--pink);}}
+/* hero background */
+.hero {background-image:linear-gradient(color-mix(in srgb,var(--bg) 80%,transparent),var(--bg) 60%),url('static/books.jpg');background-size: cover;background-position: center;}
+
+/* sections */
+section{padding:72px 0}
+h3{grid-column:1/-1;font:400 clamp(2.3rem,6vw,3.4rem)/1 var(--script);margin:0 0 10px;color:var(--blood)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3{color:var(--pink);}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) h3{color:var(--pink);}}
+h2{font:800 clamp(1.9rem,8vw,3.8rem)/1.05 var(--display);text-transform:uppercase;margin:0 0 36px;letter-spacing:-.02em}
+
+/* about */
+#about {position: relative;overflow: visible;min-height: 700px;isolation: isolate;}
+#about .wrap{position: relative;z-index: 2;}
+.letter{background:var(--paper);padding:32px;max-width:720px;font:400 1rem/1.75 var(--mono);box-shadow:8px 8px 0 var(--cerulean);position:relative}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .letter{box-shadow:8px 8px 0 var(--wine);}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) .letter{box-shadow:8px 8px 0 var(--ink);}}
+.letter p{margin:0 0 1em}
+.letter p:last-child{margin:0}
+/* about background */
+#about {background-image:linear-gradient(to left,transparent,var(--bg) 60%),linear-gradient(color-mix(in srgb,var(--bg) 30%,transparent),var(--bg) 100%),url('static/lab.jpg');background-size: cover;background-position: center;}
+@media (prefers-color-scheme:dark){:root[data-theme="light"] #about{background-image:linear-gradient(to left,color-mix(in srgb,var(--bg) 30%,transparent),var(--bg) 40%),linear-gradient(color-mix(in srgb,var(--bg) 30%,transparent),var(--bg) 100%),url('static/lab.jpg');}}
+:root[data-theme="dark"]{:root[data-theme="light"] #about{background-image:linear-gradient(to left,color-mix(in srgb,var(--bg) 30%,transparent),var(--bg) 40%),linear-gradient(color-mix(in srgb,var(--bg) 30%,transparent),var(--bg) 100%),url('static/lab.jpg');}}
+
+/* flower */
+.bloom-flower {
+    position: absolute;
+    z-index: 1;
+
+    width: clamp(220px, 35vw, 480px);
+    height: auto;
+
+    right: -5%;
+    bottom: -12%;
+
+    opacity: 0;
+    clip-path: circle(0% at 50% 50%);
+
+    transform: scale(0.45) rotate(-20deg);
+    transform-origin: center center;
+
+    pointer-events: none;
+    will-change: transform, opacity, clip-path;
+}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:var(--paper);padding:26px 22px 28px;border-top:10px solid var(--wine);display:flex;flex-direction:column;gap:12px}
+.card:nth-child(2){border-color:var(--blood)}.card:nth-child(3){border-color:var(--plum)}.card:nth-child(4){border-color:var(--wine)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card:nth-child(2){border-color:var(--mist)} :root:not([data-theme="light"]) .card:nth-child(3){border-color:var(--ink)}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) .card:nth-child(2){border-color:var(--mist)} :root:not([data-theme="light"]) .card:nth-child(3){border-color:var(--ink)}}
+.card h4{font:400 1.6rem/1.1 var(--title);margin:0;}
+h4{font-size:1.6rem;margin-bottom:0;}
+.big{font:800 1.75rem/1.1 var(--display);color:var(--wine)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .big{color:var(--pink);}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) .big{color:var(--pink);}}
+.big small{display:block;font:400 .9rem/1.3 var(--mono);color:var(--ink);margin-top:6px}
+.card p{margin:0;font-size:1.15rem;line-height:1.45}
+.stack{font:400 .8rem/1.5 var(--mono);opacity:.8;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+
+/* facts */
+.strip{position:relative;z-index:3;background:var(--darkbg);color:var(--strip-text);padding:22px 0}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 20px}
+.fact{border-left:3px solid var(--pink);padding-left:16px}
+.fact .n{font:800 clamp(1.1rem,3.2vw,1.9rem)/1 var(--display);text-transform:uppercase;white-space:nowrap}
+.fact span{font:400 clamp(.7rem,1.5vw,.9rem)/1.35 var(--mono);display:block;margin-top:6px}
+.learn{margin-top:0;margin-bottom:1.33rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 30px}
+.bar{display:grid;gap:6px;font:400 .95rem var(--mono)}
+.bar i{display:block;height:8px;background:var(--bar-background);position:relative}
+.bar i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--blood)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .bar i::after{background:var(--pink)} :root:not([data-theme="light"]) .bar i{background:var(--ink);}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) .bar i::after{background:var(--pink)}}
+
+/* skills */
+#skills {background:repeating-linear-gradient(90deg,var(--darkpink) 0 24px,var(--bg) 24px 48px);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #skills{background:repeating-linear-gradient(90deg,var(--repeating-stripe1) 0 30px,var(--repeating-stripe2) 30px 60px);}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) #skills{background:repeating-linear-gradient(90deg,var(--repeating-stripe1) 0 30px,var(--repeating-stripe2) 30px 60px);}}
+.skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,34px) clamp(14px,3.2vw,42px);max-width:940px;margin:0 auto;}
+/* skill folders */
+.skill-folder{position:relative;min-width:0;aspect-ratio:1.48;display:grid;place-items:center;isolation:isolate;transition:transform .24s ease,filter .24s ease;}
+.skill-folder:nth-child(2),.skill-folder:nth-child(5){transform:rotate(1deg)}
+.skill-folder:nth-child(3),.skill-folder:nth-child(6){transform:rotate(-1deg)}
+.skill-folder:hover{transform:translateY(-7px) rotate(0deg);}
+.skill-folder img.folder-art{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:contain;}
+.skill-folder span{position:absolute;top:58%;left:13%;right:13%;transform:translateY(-50%);color:var(--skill-folder-span);text-align:center;letter-spacing:.01em;overflow-wrap:anywhere;padding:2px 4px;}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .skill-folder img.folder-art{content:url("static/skill-folder-pink-flower.png")}}
+:root[data-theme="dark"] .skill-folder img.folder-art{content:url("static/skill-folder-pink-flower.png")}
+:root[data-theme="light"] .skill-folder img.folder-art{content:url("static/skill-folder-leather.png")}
+
+/* development */
+#development{display: grid;grid-template-columns: 1.4fr 1fr;column-gap: 80px;max-width: 1000px;margin: 0 auto;padding: 80px 0;}
+#development__column{min-width: 0;}
+.wins{list-style:none;padding:0;margin-bottom:0;display:grid;gap:14px;max-width:760px}
+.wins li{display:flex;gap:14px;align-items:baseline;font:500 1.3rem/1.5 var(--old);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.wins li:last-child{border-bottom: 0;} 
+
+/* contact */
+.contact{text-align:center;padding:72px 0 65px}
+.contact h3{font-size:clamp(2rem,6vw,3.4rem)}
+.btn{display:inline-block;margin-top:26px;font:800 1.05rem var(--display);text-transform:uppercase;padding:16px 34px;background:var(--blood);color:var(--bg);text-decoration:none;transform:rotate(-1.5deg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{background:var(--pink);}}
+:root[data-theme="dark"]{:root:not([data-theme="light"]) .btn{background:var(--pink);}}
+
+.btn:hover{transform:rotate(0)}
+.note{font:400 .9rem var(--mono);margin-top:22px;opacity:.85}
+
+/* responsive layout */
+@media(max-width:720px){
+  .hero-grid{grid-template-columns:1fr}
+  .portrait{max-width:300px}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  section{padding:52px 0}
+  .letter{padding:22px}
+
+  #skills{padding:56px 0 64px}
+  #skills h2{margin-bottom:28px}
+  .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}
+  .skill-folder{aspect-ratio:1.38}
+  .skill-folder span{font-size:clamp(.76rem,2.8vw,.98rem);left:15%;right:12%}
+  .skill-folder:nth-child(5) span,.skill-folder:nth-child(6) span{font-size:clamp(.65rem,2.45vw,.85rem)}
+  .skill-folder::before{width:clamp(30px,8vw,44px);left:7%;top:11%}
+
+  #development{grid-template-columns: 1fr;column-gap: 40px;padding: 50px 20px;}
+}
+@media(max-width:390px){.skills-grid{gap:10px 6px}.skill-folder span{font-size:.74rem}}
+@media(prefers-reduced-motion:reduce){.skill-folder{transition:none}.skill-folder:hover{transform:none}}
+
+/* 
+--------------------------------
+ELEMENTS
+-------------------------------- 
+*/
+
+/* stars */
+.spk{position:absolute;z-index:2;height:auto;filter:drop-shadow(0 3px 4px rgba(20,40,70,.18))}
+.s1{width:clamp(22px,6vw,60px);left:3%;top:26%}
+.s2{width:clamp(22px,6vw,60px);right:8%;top:9%}
+.s3{width:clamp(22px,6vw,60px);right:-1%;top:35%}
+.s4{width:clamp(22px,6vw,60px);left:-5%;top:45%}
+
+/* звездочка на папке */
+/* .skill-folder::after{
+  content:"✦";
+  position:absolute;
+  z-index:2;
+  right:7%;bottom:11%;
+  color:#e8b3b0;
+  font-size:clamp(17px,2.4vw,26px);
+  text-shadow:0 1px 2px #5b2630;
+  transform:rotate(12deg);
+  pointer-events:none;
+} */
+
+/* фон-узор "маленькие цветочки" */
+/* #person {position: relative;isolation: isolate;background: transparent;}
+#person::before {content: "";position: absolute;inset: 0;z-index: -1;pointer-events: none;background-color: var(--flower);opacity: var(--flower-op, 0.2);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='white'%3E%3Cellipse cx='16' cy='11' rx='2.6' ry='3.8'/%3E%3Cellipse cx='16' cy='21' rx='2.6' ry='3.8'/%3E%3Cellipse cx='11' cy='16' rx='3.8' ry='2.6'/%3E%3Cellipse cx='21' cy='16' rx='3.8' ry='2.6'/%3E%3Cellipse cx='48' cy='43' rx='2.6' ry='3.8'/%3E%3Cellipse cx='48' cy='53' rx='2.6' ry='3.8'/%3E%3Cellipse cx='43' cy='48' rx='3.8' ry='2.6'/%3E%3Cellipse cx='53' cy='48' rx='3.8' ry='2.6'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 64px 64px repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='white'%3E%3Cellipse cx='16' cy='11' rx='2.6' ry='3.8'/%3E%3Cellipse cx='16' cy='21' rx='2.6' ry='3.8'/%3E%3Cellipse cx='11' cy='16' rx='3.8' ry='2.6'/%3E%3Cellipse cx='21' cy='16' rx='3.8' ry='2.6'/%3E%3Cellipse cx='48' cy='43' rx='2.6' ry='3.8'/%3E%3Cellipse cx='48' cy='53' rx='2.6' ry='3.8'/%3E%3Cellipse cx='43' cy='48' rx='3.8' ry='2.6'/%3E%3Cellipse cx='53' cy='48' rx='3.8' ry='2.6'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 64px 64px repeat;
+  -webkit-mask-mode: luminance;
+          mask-mode: luminance;
+
+  -webkit-mask-repeat: repeat space;
+          mask-repeat: repeat space;
+} */
+
+/* текст на декоративном фоне */
+/* #person .wins{
+  box-shadow: 0 0 15px 10px var(--bg);
+  background:var(--bg);
+
+}*/
+
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="sg" cx=".5" cy=".42" r=".62">
+      <stop offset="0"   stop-color="#fffef2"/>
+      <stop offset=".38" stop-color="#fff3ad"/>
+      <stop offset=".72" stop-color="#ffcb3c"/>
+      <stop offset="1"   stop-color="#f7a200"/>
+    </radialGradient>
+    <path id="spk" d="M50.0,13.0 L60.0,39.2 L88.0,40.6 L66.2,58.3 L73.5,85.4 L50.0,70.0 L26.5,85.4 L33.8,58.3 L12.0,40.6 L40.0,39.2Z"/>
+  </defs>
+</svg>
+
+<header class="hero">
+  <!-- <div class="topbar"><span>А. Алишева</span><span>Казань, Россия · релокация · удалёнка</span></div> -->
+  <div class="wrap hero-grid">
+    <div>
+      <h1><span>Азалия</span><span>Алишева</span></h1>
+      <span class="script">Product analyst</span>
+      <p class="sub">Люблю, когда данные складываются в понятный вывод, на котором можно основывать бизнес-решения. Я из Казани, но открыта к релокации и удалёнке.</p>
+      <div class="tags" aria-label="Интересы">
+        <span class="tag">алтимат-фризби</span><span class="tag">пп</span><span class="tag">книги</span>
+      </div>
+    </div>
+    <div class="portrait"><img src="static/without_bg.png" alt="Азалия Алишева" width="600" height="668" class="photo">
+      <img class="spk s1" src="static/box_icon.png">
+      <img class="spk s2" src="static/sheets_icon.png">
+      <img class="spk s3" src="static/statistics_icon.png">
+      <img class="spk s4" src="static/stack_icon.png">
+      <!-- <svg class="spk s4" viewBox="-4 -4 108 108" aria-hidden="true"><use href="#spk" fill="url(#sg)" stroke="url(#sg)" stroke-width="8" stroke-linejoin="round"/></svg> -->
+    </div>
+  </div>
+  <div class="strip" aria-label="Я в цифрах">
+    <div class="wrap">
+    <div class="facts">
+      <div class="fact"><div class="n">3 место</div><span>хакатон Стартап Студии, 2024</span></div>
+      <div class="fact"><div class="n">3×</div><span>участие в ICPC (2024, 2025 и 2026)</span></div>
+      <div class="fact"><div class="n">75+</div><span>баллов на ЕГЭ по математике у моего ученика</span></div>
+      <div class="fact"><div class="n">100+</div><span>решенных задач PostgreSQL на leetcode</span></div>
+    </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>Обо мне</h2>
+    <div class="letter">
+      <p>Привет! Меня зовут Азалия и я люблю находить скрытые закономерности в данных, строить наглядные визуализации, проверять гипотезы и превращать сырые массивы в четкие выводы.</p> 
+        <p>Коммерческого опыта у меня пока нет, зато есть рекомендательная система на 3,7 млн откликов, поисковый движок и участие в запуске стартапа. 
+        Хочу вырасти в продуктового аналитика и учиться у сильной команды.</p> 
+        <p>Вне работы я увлекаюсь алтиматом-фризби, слежу за питанием и читаю.</p>
+    </div>
+  </div>
+
+  <img src="static/flower3.png" class="bloom-flower" alt="" aria-hidden="true"/>
+
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Проекты</h2>
+    <div class="projects">
+      <article class="card">
+        <h4>Job Recommendation System</h4>
+        <div class="big">AUC 0.95<small>на 3,7 млн откликов</small></div>
+        <p>Рекомендации вакансий от данных до дашборда. Сравнила Avro и Parquet с четырьмя кодеками и сократила данные с 1,7 ГБ до 4,8 МБ.</p>
+        <div class="stack">Hadoop · Hive · PySpark · Sqoop · Superset</div>
+      </article>
+      <article class="card">
+        <h4>Search Engine</h4>
+        <div class="big">BM25<small>ранжирование с нуля</small></div>
+        <p>Распределённый поиск: офлайн-индексация на MapReduce, выдача на Spark, документы в Cassandra/ScyllaDB с кастомным партиционированием.</p>
+        <div class="stack">MapReduce · Spark RDD · Cassandra</div>
+      </article>
+      <article class="card">
+        <h4>Vacancies Dashboard</h4>
+        <div class="big">1000+<small>вакансий с hh.ru</small></div>
+        <p>Собрала данные через API, обработала и сделала интерактивный дашборд на семь графиков. Весь стек упакован в Docker Compose.</p>
+        <div class="stack">Flask · NGINX · Docker Compose</div>
+      </article>
+      <article class="card">
+        <h4>Sellebra</h4>
+        <div class="big">startup<small>командный запуск</small></div>
+        <p>Движок аналитики Telegram-каналов: находит лучшие посты по метрике из реакций, просмотров и пересылок, переписывает под новый домен и пишет сценарии видео. Запуск настроили раз в неделю.</p>
+        <div class="stack">Telegram · генерация контента</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Навыки</h2>
+    <div class="skills-grid" aria-label="Профессиональные навыки">
+      <div class="skill-folder"><img class="folder-art" src="static/skill-folder-leather.png" alt=""><span>SQL</span></div>
+      <div class="skill-folder"><img class="folder-art" src="static/skill-folder-leather.png" alt=""><span>Python</span></div>
+      <div class="skill-folder"><img class="folder-art" src="static/skill-folder-leather.png" alt=""><span>ML</span></div>
+      <div class="skill-folder"><img class="folder-art" src="static/skill-folder-leather.png" alt=""><span>EDA</span></div>
+      <div class="skill-folder"><img class="folder-art" src="static/skill-folder-leather.png" alt=""><span>Визуализация<br>данных</span></div>
+      <div class="skill-folder"><img class="folder-art" src="static/skill-folder-leather.png" alt=""><span>Продуктовое<br>мышление</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="development">
+  <!-- <h3>Развиваюсь и пробую</h3> -->
+   <div class="person">
+    <h4>Здорово, что еще я</h4>
+    <ul class="wins">
+      <li><span class="star">✦</span>Принимала участие в судейской коллегии турнира матбоев Kazan Math Open</li>
+      <li><span class="star">✦</span>Курировала первокурсников в университете (2025)</li>
+      <li><span class="star">✦</span>Готовила 11-классника к ЕГЭ по математике, результат 75+</li>
+      <li><span class="star">✦</span>Работала в команде на ICPC и в стартапе Sellebra</li>
+      <li><span class="star">✦</span>Обучала химические графовые нейронные модели</li>
+    </ul>
+  </div>
+
+  <div class="numbers"> <!-- TODO: wine или blood блок уходящий до края вправо -->
+    <div class="learn">
+      <h4>Сейчас прокачиваю</h4>
+      <div class="bar">Когортный анализ<i style="--w:15%"></i></div>
+      <div class="bar">Продуктовые метрики<i style="--w:30%"></i></div>
+      <div class="bar">Unit-экономика<i style="--w:10%"></i></div>
+      <div class="bar">Оптимизация SQL<i style="--w:20%"></i></div>
+      <div class="bar">A/B-тесты: от теории к практике<i style="--w:45%"></i></div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- <div class="band band-stripe"></div> for background -->
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h3>Давайте знакомиться!</h3>
+    <p>Ищу первую роль продуктового аналитика, стажировку или команду с интересной задачей.</p>
+    <a class="btn" href="https://t.me/AzaliaAlisheva">Написать в Telegram</a>
+    <p class="note">@AzaliaAlisheva · Казань · релокация и удалёнка</p>
+  </div>
+</footer>
+<script>
+
+const sections = document.querySelectorAll("#about");
+
+function updateFlowers() {
+    const viewportHeight = window.innerHeight;
+
+    sections.forEach((section) => {
+        const flower = section.querySelector(".bloom-flower");
+        if (!flower) return;
+
+        const rect = section.getBoundingClientRect();
+
+        // Прогресс прокрутки от 0 до 1
+        const progress = Math.min(
+            1,
+            Math.max(
+                0,
+                (viewportHeight - rect.top) /
+                (viewportHeight + rect.height) * 1.5
+            )
+        );
+
+        // Плавное появление и раскрытие
+        const scale = 0.45 + progress * 0.55;
+        const rotation = -20 + progress * 20;
+        const reveal = progress * 75;
+
+        flower.style.opacity = progress;
+        flower.style.clipPath =
+            `circle(${reveal}% at 50% 50%)`;
+
+        flower.style.transform =
+            `scale(${scale}) rotate(${rotation}deg)`;
+    });
+}
+
+let ticking = false;
+
+window.addEventListener("scroll", () => {
+    if (!ticking) {
+        requestAnimationFrame(() => {
+            updateFlowers();
+            ticking = false;
+        });
+        ticking = true;
+    }
+}, { passive: true });
+
+window.addEventListener("resize", updateFlowers);
+
+// Начальное состояние
+updateFlowers();
+
+</script>
+</body>
+</html>
